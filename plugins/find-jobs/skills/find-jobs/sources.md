@@ -8,15 +8,15 @@
 |---|---|---|---|
 | 원티드 | `https://www.wanted.co.kr/api/v4/jobs?country=kr&tag_type_ids=<분류>&job_sort=job.latest_order&years=<최소>&years=<최대>&locations=all&limit=60&offset=0` | `/api/v4/jobs/<id>`, 사용자용 링크 `/wd/<id>` | 분류: 872 서버, 660 Java, 655 데이터 엔지니어. 다른 직군의 번호는 원티드 직군 페이지 주소에서 확인 |
 | 점핏 | `https://jumpit-api.saramin.co.kr/api/positions?jobCategory=<분류>&career=<연차>&sort=rsp_rate&page=1` | `/api/position/<id>`(단수형), 사용자용 링크 `https://jumpit.saramin.co.kr/position/<id>` | 분류 1은 서버/백엔드. 마감일 있음. 키워드 검색은 무관한 공고가 섞임. 경력 표시와 본문이 다를 수 있음 |
-| 잡코리아 | `https://www.jobkorea.co.kr/Search/?stext=<검색어>` | `/Recruit/GI_Read/<id>` | 교육 과정 광고가 섞임. 상세는 마감일·절차만 읽히고 업무·자격요건은 대부분 안 읽힘 |
-| 토스 | `https://toss.im/career/jobs?job_category=engineering` | `/career/job-detail?job_id=<id>` | 마감일 없음. 여러 포지션을 묶은 페이지는 요건이 안 읽힘 |
+| 잡코리아 | `https://www.jobkorea.co.kr/Search/?stext=<검색어>` | `/Recruit/GI_Read/<id>` | 교육 과정 광고가 섞임. 상세는 마감일·절차만 읽히고 업무·자격요건은 iframe이나 이미지라 **헤드리스로 읽는다** (4건 확인) |
+| 토스 | `https://toss.im/career/jobs?job_category=engineering` | `/career/job-detail?job_id=<id>` | 마감일 없음. 여러 포지션을 묶은 페이지에는 요건이 없음(헤드리스로도 같음) |
 | 랠릿 | `https://www.rallit.com/?jobGroup=DEVELOPER` | `/positions/<id>` | 개발 직군 전체가 섞임. 마감일 없음 |
 
 `<회사>.career.greetinghr.com`을 쓰는 회사의 상세 페이지(`/ko/o/<id>`)도 읽힌 적이 있다.
 
 ## 목록이 읽히지 않는 곳
 
-웹 검색으로 도메인을 좁혀 찾고, 회사 채용 페이지나 위 사이트에서 같은 공고의 원문을 확인한다.
+웹 검색으로 도메인을 좁혀 찾고, 회사 채용 페이지나 위 사이트에서 같은 공고의 원문을 확인한다. 상세 주소를 알면 헤드리스 읽기를 시도한다(자소설닷컴 제외).
 
 | 사이트 | 도메인 | 이유 |
 |---|---|---|

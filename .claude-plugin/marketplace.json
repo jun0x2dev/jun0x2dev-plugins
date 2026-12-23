@@ -53,7 +53,7 @@
     {
       "name": "find-jobs",
       "description": "이력서·포트폴리오를 읽고 맞는 채용 공고를 찾아 핏 점수, 채용 절차, 일정, 수정 코멘트를 MD로 정리",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": {
         "name": "jun0x2dev"
       },
