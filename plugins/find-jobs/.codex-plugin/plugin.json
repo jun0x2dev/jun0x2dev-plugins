@@ -1,27 +1,36 @@
 {
   "name": "find-jobs",
-  "version": "1.1.0",
-  "description": "Read a resume or portfolio, find matching Korean job postings, and organize fit scores, hiring steps, deadlines, and resume edit notes in Markdown",
+  "version": "1.2.0",
+  "description": "Find Korean job postings that match a resume, organize fit scores and deadlines in Markdown, and tailor the resume to a chosen posting",
   "author": {
     "name": "jun0x2dev",
     "url": "https://github.com/jun0x2dev"
   },
   "homepage": "https://github.com/jun0x2dev/jun0x2dev-plugins/tree/main/plugins/find-jobs",
   "repository": "https://github.com/jun0x2dev/jun0x2dev-plugins",
-  "keywords": ["jobs", "resume", "career", "recruiting"],
+  "keywords": [
+    "jobs",
+    "resume",
+    "career",
+    "recruiting"
+  ],
   "skills": "./skills/",
   "interface": {
     "displayName": "Find Jobs",
-    "shortDescription": "Find job postings that match your resume.",
-    "longDescription": "Provides a skill that reads a resume or portfolio, searches Korean job sites, reads each posting, and keeps a Markdown list with fit scores, hiring steps, deadlines, and resume edit notes.",
+    "shortDescription": "Find matching jobs and tailor your resume.",
+    "longDescription": "Provides two skills: find-jobs searches Korean job sites and keeps a Markdown list with fit scores, hiring steps, deadlines, and edit notes; tailor-resume compares one posting with a resume and writes a tailored copy after confirmation.",
     "developerName": "jun0x2dev",
     "category": "Productivity",
-    "capabilities": ["Read", "Write", "Interactive"],
+    "capabilities": [
+      "Read",
+      "Write",
+      "Interactive"
+    ],
     "websiteURL": "https://github.com/jun0x2dev/jun0x2dev-plugins/tree/main/plugins/find-jobs",
     "defaultPrompt": [
       "Use find-jobs with resume.md.",
       "Use find-jobs with resume.md and portfolio.md for fintech roles.",
-      "Use find-jobs to refresh my job list."
+      "Use tailor-resume for this job posting link."
     ],
     "brandColor": "#7C3AED"
   }
