@@ -49,6 +49,17 @@
       "source": "./plugins/apidoc-command",
       "category": "productivity",
       "homepage": "https://github.com/jun0x2dev/jun0x2dev-plugins/tree/main/plugins/apidoc-command"
+    },
+    {
+      "name": "find-jobs",
+      "description": "이력서·포트폴리오를 읽고 맞는 채용 공고를 찾아 핏 점수, 채용 절차, 일정, 수정 코멘트를 MD로 정리",
+      "version": "1.0.0",
+      "author": {
+        "name": "jun0x2dev"
+      },
+      "source": "./plugins/find-jobs",
+      "category": "productivity",
+      "homepage": "https://github.com/jun0x2dev/jun0x2dev-plugins/tree/main/plugins/find-jobs"
     }
   ]
 }

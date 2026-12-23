@@ -1,0 +1,28 @@
+{
+  "name": "find-jobs",
+  "version": "1.0.0",
+  "description": "Read a resume or portfolio, find matching Korean job postings, and organize fit scores, hiring steps, deadlines, and resume edit notes in Markdown",
+  "author": {
+    "name": "jun0x2dev",
+    "url": "https://github.com/jun0x2dev"
+  },
+  "homepage": "https://github.com/jun0x2dev/jun0x2dev-plugins/tree/main/plugins/find-jobs",
+  "repository": "https://github.com/jun0x2dev/jun0x2dev-plugins",
+  "keywords": ["jobs", "resume", "career", "recruiting"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Find Jobs",
+    "shortDescription": "Find job postings that match your resume.",
+    "longDescription": "Provides a skill that reads a resume or portfolio, searches Korean job sites, reads each posting, and keeps a Markdown list with fit scores, hiring steps, deadlines, and resume edit notes.",
+    "developerName": "jun0x2dev",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write", "Interactive"],
+    "websiteURL": "https://github.com/jun0x2dev/jun0x2dev-plugins/tree/main/plugins/find-jobs",
+    "defaultPrompt": [
+      "Use find-jobs with resume.md.",
+      "Use find-jobs with resume.md and portfolio.md for fintech roles.",
+      "Use find-jobs to refresh my job list."
+    ],
+    "brandColor": "#7C3AED"
+  }
+}
