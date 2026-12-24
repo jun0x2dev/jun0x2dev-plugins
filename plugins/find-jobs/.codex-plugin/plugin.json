@@ -1,6 +1,6 @@
 {
   "name": "find-jobs",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Find Korean job postings that match a resume, organize fit scores and deadlines in Markdown, and tailor the resume to a chosen posting",
   "author": {
     "name": "jun0x2dev",

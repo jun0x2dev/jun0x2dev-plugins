@@ -53,7 +53,7 @@
     {
       "name": "find-jobs",
       "description": "이력서 기준으로 맞는 채용 공고를 찾아 정리하고, 고른 공고에 맞춘 이력서를 생성",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "author": {
         "name": "jun0x2dev"
       },
